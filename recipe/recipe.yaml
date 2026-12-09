@@ -1,5 +1,5 @@
 context:
-  version: "5.2.1"
+  version: "5.2.3"
 
 package:
   name: shopify-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/@shopify/cli/-/cli-${{ version }}.tgz
-  sha256: 4a79f816c6cd6236b3e12acd4141ab1aab91c27380cf0a425be874516f4e232d
+  sha256: baedc4188a6cfbd96cca3e3e192509e4e9dd6cd348af540b85dc2cbe13bff22f
 
 build:
   noarch: generic
